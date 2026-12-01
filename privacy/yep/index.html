@@ -3,7 +3,7 @@ main{max-width:720px;margin:0 auto;padding:56px 20px 80px}h1{font-size:2rem;line
 h2{font-size:1.25rem;margin:2.2em 0 .4em}h3{font-size:1.05rem;margin:1.6em 0 .3em}a{color:inherit}
 .date{color:#555;margin:0 0 2em}ul,ol{padding-left:1.2em}li{margin:.3em 0}footer{margin-top:4em;color:#555;font-size:.9rem}
 @media(prefers-color-scheme:dark){body{background:#0b0b0b;color:#f2f2f2}.date,footer{color:#aaa}}</style></head><body><main><h1>Yep privacy policy</h1>
-<p class="date">Last updated: 18 November 2026</p>
+<p class="date">Last updated: 2 December 2026</p>
 <p>Yep is made by Briqvo (Abdullah Ventures LLC). Contact: <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>.</p>
 <h2>The short version</h2>
 <p>Yep stores a name, the hour someone is usually up, and the time their phone was first used on each of the last fourteen days. It never keeps or sends which apps were used, messages, or where the phone is. There is no account.</p>
@@ -11,8 +11,8 @@ h2{font-size:1.25rem;margin:2.2em 0 .4em}h3{font-size:1.05rem;margin:1.6em 0 .3e
 <p>Android shows the first time a phone was used each day only through "usage access", and warns that it could show which apps are used. Yep uses it for one thing: the time the phone was first unlocked today (on a phone with no lock screen, the first time an app was opened). It goes through the phone's list of usage events on the phone itself to find that moment, and keeps only the time. It never keeps or sends which apps were used, for how long, or anything inside them. You can switch usage access off at any time in the phone's settings.</p>
 <h2>What is sent, and who sees it</h2>
 <p>When you turn on your light, Yep's server stores:</p>
-<ul><li>the name your family calls you,</li><li>the hour you are usually up by, and your clock's distance from UTC,</li><li>the time your phone was first used on each of the last fourteen days.</li></ul>
-<p>Your phone sends this about every fifteen minutes. The people who follow you, and anyone with your link, can see it.</p>
+<ul><li>the name your family calls you,</li><li>the hour you are usually up by, and your clock's distance from UTC,</li><li>the time your phone was first used on each of the last fourteen days,</li><li>the random install ID of the phone that turned on the light, to check its plan with RevenueCat. It is not shown to anyone and is deleted with the light.</li></ul>
+<p>Your phone sends the times about every fifteen minutes. The people who follow you, and anyone with your link, can see everything in this list except the install ID.</p>
 <p>When you follow someone, Yep's server stores the name you typed, so they can see who follows them. Your phone checks their light about every fifteen minutes and shows you one notification on a day with no sign by their usual hour. That notification is made on your phone.</p>
 <p>To stop one connection flooding the service, the server counts requests per IP address per hour and per day; these counters are deleted within two days.</p>
 <h2>Deletion</h2>
