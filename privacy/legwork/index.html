@@ -3,7 +3,7 @@ main{max-width:720px;margin:0 auto;padding:56px 20px 80px}h1{font-size:2rem;line
 h2{font-size:1.25rem;margin:2.2em 0 .4em}h3{font-size:1.05rem;margin:1.6em 0 .3em}a{color:inherit}
 .date{color:#555;margin:0 0 2em}ul,ol{padding-left:1.2em}li{margin:.3em 0}footer{margin-top:4em;color:#555;font-size:.9rem}
 @media(prefers-color-scheme:dark){body{background:#0b0b0b;color:#f2f2f2}.date,footer{color:#aaa}}</style></head><body><main><h1>Legwork privacy policy</h1>
-<p class="date">Last updated: 2 December 2026</p>
+<p class="date">Last updated: 7 December 2026</p>
 <p>Legwork is made by Briqvo (Abdullah Ventures LLC). Contact: <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>.</p>
 <h2>The short version</h2>
 <p>Steps are counted on your phone from its own step sensor. The only step data Legwork sends is your total for each day of a race you are in, with the name you chose. No location, no health records, no account.</p>
@@ -19,12 +19,14 @@ h2{font-size:1.25rem;margin:2.2em 0 .4em}h3{font-size:1.05rem;margin:1.6em 0 .3e
 <p>A race is deleted 60 days after its last day. You can leave a race (your runner is removed) and the person who started it can delete it, which removes it at once. To ask for a deletion sooner, write to <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a> with the link.</p>
 <h2>Service providers</h2>
 <p>The server runs on Cloudflare (Workers and D1). Connections are encrypted. The race page's fonts are served by the same server; nothing on it is loaded from other services. Purchases go through Google Play and RevenueCat (a random install ID and the receipt). See <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> and <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>App review access</h2>
+<p>Settings has an "App review access" screen for app store reviewers. You do not need it to use the app. If you enter a code there, the app sends it with its random install ID to Legwork's server, which checks the code and does not store it. If the code is right, the server keeps the install ID, a one-way hash of the code (not the code itself) and the last time the app checked its access. The app checks when it opens. These details are deleted when you turn review access off. After we change the code, or after 180 days without a check, the next daily cleanup deletes them. To limit wrong tries, the server counts them per IP address per hour; these counters are deleted within two days.</p>
 <h2>What Legwork does not do</h2>
 <p>No ads, no analytics, no location, no health records, no selling of data, no account.</p>
 <h2>Who is responsible</h2>
 <p>Briqvo (Abdullah Ventures LLC) decides how the data described here is used (the "controller" under data protection law). Contact: <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>.</p>
 <h2>Why we use it (legal basis)</h2>
-<ul><li>To give you what you asked for: the link, the page and what people add to it (performance of a contract; GDPR and UK GDPR Article 6(1)(b), LGPD Article 7(V)).</li><li>To keep the service safe: rate limits, reports and taking down unlawful content (legitimate interests, Article 6(1)(f); LGPD Article 7(IX)).</li><li>Purchases: to give you what you bought and keep the records the law requires (contract and legal obligation).</li></ul>
+<ul><li>To give you what you asked for: the link, the page and what people add to it (performance of a contract; GDPR and UK GDPR Article 6(1)(b), LGPD Article 7(V)).</li><li>To keep the service safe: rate limits, reports and taking down unlawful content (legitimate interests, Article 6(1)(f); LGPD Article 7(IX)).</li><li>Purchases: to give you what you bought and keep the records the law requires (contract and legal obligation).</li><li>App review access: so app store reviewers can check the app (legitimate interests, Article 6(1)(f); LGPD Article 7(IX)).</li></ul>
 <p>We do not use any of it for advertising, profiling or automated decisions about you.</p>
 <h2>Where it is processed</h2>
 <p>Data on the server is processed by Cloudflare, and purchase records by Google Play and RevenueCat. These providers may process data in the United States and other countries. Where data leaves the EU, EEA or UK, it is protected by the safeguards those providers offer, such as the European Commission's Standard Contractual Clauses.</p>
