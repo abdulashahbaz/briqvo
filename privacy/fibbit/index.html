@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fibbit privacy policy</title><meta name="robots" content="index,follow"><style>body{margin:0;background:#fff;color:#0b0b0b;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 20px 80px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
+h2{font-size:1.25rem;margin:2.2em 0 .4em}h3{font-size:1.05rem;margin:1.6em 0 .3em}a{color:inherit}
+.date{color:#555;margin:0 0 2em}ul,ol{padding-left:1.2em}li{margin:.3em 0}footer{margin-top:4em;color:#555;font-size:.9rem}
+@media(prefers-color-scheme:dark){body{background:#0b0b0b;color:#f2f2f2}.date,footer{color:#aaa}}code{font:.9em ui-monospace,Consolas,monospace}</style></head><body><main><h1>Fibbit privacy policy</h1>
+<p class="date">Last updated: 12 December 2026</p>
+<p>Fibbit is made by Briqvo (Abdullah Ventures LLC). Contact: <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>.</p>
+<h2>The short version</h2>
+<p>Fibbit is a party game. The host plays in the app; friends join from their phone's browser. There are no accounts, no ads, no analytics and no tracking.</p>
+<h2>On the host's phone</h2>
+<p>The name and face (emoji) you play under, your last game settings, the prompts you write yourself (Party Pass), and, while a room is open, its code and your player token, so the app can rejoin after it was closed. All of it stays on the phone, in the app's own storage, and goes when you delete the app or its data.</p>
+<h2>During a game</h2>
+<p>To show everyone's moves on everyone's phone, these pass through Fibbit's server (Cloudflare Workers and Durable Objects, run for Briqvo):</p>
+<ul><li>each player's name and chosen emoji, and a random token that lets their phone rejoin after it sleeps;</li><li>what players type and draw in the game: Bluff answers, Sketch Telephone lines, drawings and guesses, the host's own prompts if a game uses them;</li><li>votes and scores, and when each player is connected.</li></ul>
+<p>They are kept only in that room's storage and shown only to the players in the room and on its big screen. <strong>A room and everything in it is deleted when the host ends it, after 90 minutes with nothing happening, or 12 hours after it was opened, whichever comes first.</strong> Nothing is logged, and nobody at Briqvo can open a room.</p>
+<p>Votes in Most Likely To are anonymous: the screens show how many votes each player got, never who voted for whom (the server needs to know who voted to count the round; it never shows it to anyone and deletes it with the room).</p>
+<p>The word filter refuses slurs, sexual words and the strongest swearing in names and answers, before anything is shown to anyone. The host can remove a player.</p>
+<h2>The guest page</h2>
+<p>The page keeps in the guest's own browser (local storage) the name and face they chose, their player token and any unfinished drawing, so a phone that sleeps comes back as the same player. The page deletes these when the room ends. The page loads nothing from any other server (its fonts and pictures come from Fibbit's server), sets no cookies and asks for no permissions; it may ask the browser to keep the screen on during the game.</p>
+<h2>The Party Pass</h2>
+<p>Bought by the host through Google Play. RevenueCat (our purchase service) receives a random install id made by the app, not tied to you, and the purchase. When the host opens a room, the server asks RevenueCat whether that install id holds the Party Pass, to lift the room's limits; it keeps only the answer, with the room.</p>
+<h2>App review access</h2>
+<p>Settings has an "App review access" screen for app store reviewers. You do not need it to use the app. If you enter a code there, the app sends it with its random install ID to Fibbit's server, which checks the code and does not store it. If the code is right, the server keeps the install ID, a one-way hash of the code (not the code itself) and the last time the app checked its access, and that install's rooms get the Party Pass limits. The app checks when it opens. These details are deleted when you turn review access off, the next time the app checks after we change the code, and in any case after 180 days without a check. To limit wrong tries, the server counts them per connection per hour, in memory only.</p>
+<h2>Connections</h2>
+<p>Like every website, the server sees the connection's IP address. Fibbit uses it, in memory only, to limit how many rooms one connection can open in an hour and how many review codes it can try, and never stores it. Cloudflare processes it as the network provider.</p>
+<h2>Service providers</h2>
+<p>The server runs on Cloudflare (Workers and Durable Objects). Connections are encrypted. Purchases go through Google Play and RevenueCat. See <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> and <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>Who is responsible</h2>
+<p>Briqvo (Abdullah Ventures LLC) decides how the data described here is used (the "controller" under data protection law). Contact: <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>.</p>
+<h2>Why we use it (legal basis)</h2>
+<ul><li>To run the game you started or joined (performance of a contract; GDPR and UK GDPR Article 6(1)(b), LGPD Article 7(V)).</li><li>To keep the service safe: rate limits, the word filter and removing players (legitimate interests, Article 6(1)(f); LGPD Article 7(IX)).</li><li>App review access: so app store reviewers can check the app (legitimate interests, Article 6(1)(f); LGPD Article 7(IX)).</li><li>Purchases: to give you what you bought and keep the records the law requires (contract and legal obligation).</li></ul>
+<p>We do not use any of it for advertising, profiling or automated decisions about you.</p>
+<h2>Where it is processed</h2>
+<p>Game and app review access data is processed by Cloudflare, and purchase records by Google Play and RevenueCat. These providers may process data in the United States and other countries. Where data leaves the EU, EEA or UK, it is protected by the safeguards those providers offer, such as the European Commission's Standard Contractual Clauses.</p>
+<h2>Your rights</h2>
+<p>Wherever you live you can ask us to show you, correct, delete or hand over the data we hold about you, and to stop or limit using it. In the EU, EEA and UK you can also complain to your data protection authority; in Brazil, to the ANPD. A game lasts at most 12 hours and nobody at Briqvo can open a room, so there is usually nothing on our server to give you; the rest is on the phone, where you can delete it yourself. Write to <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a>; we answer within one month.</p>
+<p>We do not sell or share personal information, as California law defines those words, and we have not done so in the last 12 months.</p>
+<h2>Children</h2>
+<p>Fibbit is for people 13 and over. Its word lists and prompts are PG-13.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date.</p><footer>Briqvo · <a href="mailto:briqvo@gmail.com">briqvo@gmail.com</a> · <a href="https://abdulashahbaz.github.io/briqvo/terms/">Terms of use</a></footer></main></body></html>
